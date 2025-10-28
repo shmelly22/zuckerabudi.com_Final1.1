@@ -1,0 +1,231 @@
+/* < 450px */
+@media (max-width:449px){
+  html,body{
+    overflow-x:hidden;
+  }
+  .hero-grid{
+    grid-template-columns:1fr;
+    gap:1rem;
+  }
+  .cards{
+    grid-template-columns:1fr;
+  }
+  .notes-grid{
+    grid-template-columns:1fr;
+  }
+  .about-grid{
+    flex-direction:column;
+    align-items:flex-start;
+  }
+  .contact-grid{
+    display:flex;
+    flex-direction:column;
+    gap:1rem;
+  }
+  .support{
+    align-items:center;
+    text-align:center;
+  }
+  .support p{
+    align-self:center;
+  }
+  .mobile-toggle{
+    display:flex;
+  }
+  .main-nav{
+    display:none;
+    position: fixed;
+    top: 1rem;
+    right: 5rem;
+    background:#fff;
+    padding:12px;
+    box-shadow:0 8px 28px rgba(0,0,0,0.08);
+    border-radius:10px;
+    flex-direction:column;
+    min-width:200px;
+    z-index:999;
+  }
+  .main-nav a{
+    display:block;
+    padding:8px 0;
+  }
+  .main-nav.open{
+    display:flex !important;
+  }
+  #notes .carousel .note{
+    max-width:100%;
+    min-height:180px;
+  }
+  .carousel-control{
+    width:12%;
+  }
+  .carousel-indicators{
+    bottom:-24px;
+  }
+  .site-header.hide .mobile-toggle{
+    transform:translateY(-110%);
+    opacity:0;
+    pointer-events:none;
+  }
+  .hero-media img{
+    transform:none;
+    object-position:center;
+  }
+}
+
+/* 450px–799px */
+@media (min-width:450px) and (max-width:799px){
+  html,body{
+    overflow-x:hidden;
+  }
+  .hero-grid{
+    grid-template-columns:1fr;
+    gap:1rem;
+  }
+  .cards{
+    grid-template-columns:repeat(2,1fr);
+  }
+  .notes-grid{
+    grid-template-columns:repeat(2,1fr);
+  }
+  .about-grid{
+    flex-direction:column;
+    align-items:flex-start;
+  }
+  .contact-grid{
+    display:flex;
+    flex-direction:column;
+    gap:1.25rem;
+  }
+  .support{
+    align-items:center;
+    text-align:center;
+  }
+  .support p{
+    align-self:center;
+  }
+  .mobile-toggle{
+    display:flex;
+  }
+  .main-nav{
+    display:none;
+    position: fixed;
+    top: 1rem;
+    right: 5rem;
+    background:#fff;
+    padding:12px;
+    box-shadow:0 8px 28px rgba(0,0,0,0.08);
+    border-radius:10px;
+    flex-direction:column;
+    min-width:200px;
+    z-index:999;
+  }
+  .main-nav a{
+    display:block;
+    padding:8px 0;
+  }
+  .main-nav.open{
+    display:flex !important;
+  }
+  #notes .carousel .note{
+    max-width:95%;
+    min-height:200px;
+  }
+  .carousel-control{
+    width:10%;
+  }
+  .site-header.hide .mobile-toggle{
+    transform:translateY(-110%);
+    opacity:0;
+    pointer-events:none;
+  }
+  .hero-media img{
+    transform:none;
+    object-position:center;
+  }
+}
+
+/* 800px–1199px */
+@media (min-width:800px) and (max-width:1199px){
+  html,body{
+    overflow-x:hidden;
+  }
+  .hero-grid{
+    grid-template-columns:1fr 420px;
+    gap:2rem;
+  }
+  .cards{
+    grid-template-columns:repeat(3,1fr);
+  }
+  .notes-grid{
+    grid-template-columns:repeat(3,1fr);
+  }
+  .contact-grid{
+    display:grid;
+    grid-template-columns:1fr 320px;
+    gap:1.25rem;
+  }
+  .mobile-toggle{
+    display:flex;
+  }
+  .main-nav{
+    display:none;
+  }
+  .main-nav.open{
+    display:flex !important;
+  }
+  #notes .carousel .note{
+    max-width:90%;
+    min-height:220px;
+  }
+  .site-header.hide .mobile-toggle{
+    transform:translateY(-110%);
+    opacity:0;
+    pointer-events:none;
+  }
+  .hero{ padding-bottom:0.25rem; }
+  .hero-media img{
+    transform:translateY(-200px);
+    object-position:center 20%;
+  }
+}
+
+/* ≥ 1200px */
+@media (min-width:1200px){
+  .hero-grid{
+    grid-template-columns:1fr 420px;
+  }
+  .cards{
+    grid-template-columns:repeat(3,1fr);
+  }
+  .notes-grid{
+    grid-template-columns:repeat(3,1fr);
+  }
+  .contact-grid{
+    display:grid;
+    grid-template-columns:1fr 320px;
+  }
+  .main-nav{
+    display:none;
+  }
+  .main-nav.open{
+    display:flex !important;
+  }
+  .hero{ padding-bottom:0; }
+  .hero-media img{
+    transform:translateY(-260px);
+    object-position:center 18%;
+  }
+}
+
+/* component level responsiveness*/
+.cards, .notes-grid{ container-type:inline-size; }
+@container (max-width:720px){
+  .cards{ gap:.75rem; }
+  .card img{ height:150px; }
+  .card-body h3{ font-size:1rem; }
+  .card-body p{ font-size:.95rem; }
+}
+@container (max-width:640px){
+  .note{ padding:.85rem; font-size:1.25rem; }
+}
